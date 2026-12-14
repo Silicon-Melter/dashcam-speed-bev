@@ -1,0 +1,13 @@
+# Developed with Python 3.11, torch 2.8 + CUDA, torchvision 0.23.
+torch==2.8.*
+torchvision==0.23.*
+timm>=1.0
+opencv-python
+numpy
+pandas
+scipy
+matplotlib
+# optional
+scikit-learn      # speed.geom_baseline (ridge baseline)
+python-pptx       # scripts/make_slides.py
+huggingface_hub   # scripts/package_bev.py --hf_repo

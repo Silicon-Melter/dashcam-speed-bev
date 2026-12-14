@@ -1,0 +1,22 @@
+{
+  "note": "Transcribed from docs/RESEARCH_LOG.md entry 021 (per-segment values to 2 decimals). Superseded by runs/final/test_metrics.json wherever that file exists.",
+  "sha256": "6e4a4e6ef08b16be70790226a4beba3eeee9994bfebc2cf4903c2418df9621d0",
+  "n_frames": 9600,
+  "rmse_ms": 0.3156,
+  "rmse_kmh": 1.136,
+  "rmse_raw_ms": 0.458,
+  "bias_ms": -0.008,
+  "rmse_stopped_ms": 0.195,
+  "rmse_moving_ms": 0.322,
+  "by_bin": {"0": 0.195, "0-5": 0.301, "5-15": 0.473, "15-25": 0.391, "25+": 0.278},
+  "per_segment": {
+    "398": {"rmse_ms": 0.41, "bias_ms": -0.20},
+    "400": {"rmse_ms": 0.32, "bias_ms": 0.11},
+    "408": {"rmse_ms": 0.43, "bias_ms": -0.32},
+    "409": {"rmse_ms": 0.21, "bias_ms": -0.11},
+    "410": {"rmse_ms": 0.14, "bias_ms": 0.04},
+    "411": {"rmse_ms": 0.18, "bias_ms": 0.01},
+    "413": {"rmse_ms": 0.41, "bias_ms": 0.36},
+    "414": {"rmse_ms": 0.28, "bias_ms": 0.05}
+  }
+}
