@@ -51,7 +51,7 @@ The data is a 76-segment subset of [comma2k19](https://github.com/commaai/comma2
 
 **Intuition.** A single image holds no speed at all: a parked car and one at 30 m/s can produce the same frame. Speed only appears in how the scene moves between frames. Image motion alone is also ambiguous. Optical-flow magnitude is roughly
 
-$$\|\text{flow}\| \propto \frac{v}{Z},$$
+$$\lVert \text{flow} \rVert \propto \frac{v}{Z},$$
 
 so a fast car passing distant trees looks like a slow car passing a near wall. A network fed raw flow therefore has to guess depth from appearance, and that guess fails on unseen roads. Our first flow-based model was off by ±3 m/s per segment for exactly this reason.
 
@@ -61,7 +61,7 @@ $$u = c_x + f\frac{X}{Z}, \qquad v = y_h + f\frac{h}{Z},$$
 
 where $(c_x, y_h)$ is the vanishing point. Each frame is resampled onto a metric ground grid: a **bird's-eye view (BEV)**, 6.5–26 m ahead × ±6 m, with 196 × 240 cells of 0.1 m × 0.05 m.
 
-- In this view every road mark moves by exactly $v\,\Delta t$ metres per frame, wherever it is. Measuring speed becomes measuring a displacement in metres.
+- In this view every road mark moves by exactly $v \cdot \Delta t$ metres per frame, wherever it is. Measuring speed becomes measuring a displacement in metres.
 - The parameters are f = 910 px (comma2k19 intrinsics) and h = 1.22 m.
 - The vanishing point is estimated per segment from RAFT optical flow (least-squares focus of expansion, using images only). The same procedure runs on test images, and it also absorbs the camera re-mounts.
 
